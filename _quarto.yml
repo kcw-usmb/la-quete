@@ -1,0 +1,83 @@
+# Fichier produit par outils/construire.py à partir de outils/_quarto.gabarit.yml : ne pas modifier à la main.
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - assets/fonts/*.woff2
+    - assets/fonts/*.txt
+
+lang: fr
+
+book:
+  title: "La Quête — le livre"
+  subtitle: "L'économie en quarante-quatre questions"
+  author: "Kristian Colletis-Wahl"
+  date: today
+  date-format: "D MMMM YYYY"
+  site-url: https://kcw-usmb.github.io/la-quete/
+  repo-url: https://github.com/kcw-usmb/la-quete
+  output-file: la-quete
+  search: true
+  downloads: [pdf, epub]
+  sidebar:
+    style: docked
+    collapse-level: 1
+  page-navigation: true
+  page-footer:
+    left: |
+      La Quête — le livre · Kristian Colletis-Wahl · Université Savoie Mont Blanc
+    center: |
+      Texte sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)
+    right: |
+      [Signaler une erreur](mailto:kcoll@univ-smb.fr?subject=La%20Qu%C3%AAte%20%E2%80%94%20signalement){.signaler}
+  chapters:
+    - index.qmd
+    - part: "Partie I — Les questions fondatrices"
+      chapters:
+        - chapitres/richesse/index.qmd
+        - chapitres/marche/index.qmd
+        - chapitres/valeur-ajoutee/index.qmd
+        - chapitres/prix/index.qmd
+        - chapitres/absurdites-collectives/index.qmd
+    - part: "Partie II — Les grandes questions modernes"
+      chapters:
+        - chapitres/chiffres/index.qmd
+        - chapitres/chomage/index.qmd
+        - chapitres/monnaie/index.qmd
+        - chapitres/inflation/index.qmd
+        - chapitres/inegalites/index.qmd
+        - chapitres/contre-l-etat/index.qmd
+    - part: "Partie III — Innover"
+      chapters:
+        - chapitres/silicon-valley/index.qmd
+        - chapitres/ia/index.qmd
+    - part: "Annexes"
+      chapters:
+        - annexes/bestiaire/index.qmd
+
+format:
+  html:
+    theme: [cosmo, assets/la-quete.scss]
+    number-sections: false
+    toc: true
+    toc-title: "Dans ce chapitre"
+    toc-depth: 3
+    link-external-newwindow: false
+    include-after-body: assets/signaler.html
+    citations-hover: false
+    footnotes-hover: true
+  epub:
+    number-sections: false
+    toc: true
+    css: assets/epub.css
+  pdf:
+    documentclass: scrbook
+    classoption: [oneside]
+    number-sections: false
+    toc: true
+    papersize: a4
+    fontsize: 11pt
+    pdf-engine: xelatex
+    colorlinks: true
+    linkcolor: "black"
+    urlcolor: "black"

@@ -1,0 +1,118 @@
+---
+title: "La Quête — le livre"
+subtitle: "L'économie en quarante-quatre questions"
+toc: false
+page-layout: full
+title-block-banner: false
+---
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div class="accueil">
+<section class="hero">
+<p class="kicker">Manuel d’économie politique · accès ouvert</p>
+<p class="chapo">Chaque chapitre part d’une énigme, confronte les réponses des écoles sans trancher à votre place, démonte un piège logique et relit l’actualité avec ces outils. Pour les étudiants de licence, et pour quiconque veut se faire son propre jugement.</p>
+<p class="actions"><a class="bouton plein" href="chapitres/monnaie/">Commencer par la monnaie (ch. 9)</a> <a class="bouton" href="#sommaire">Voir le sommaire</a></p>
+</section>
+
+<section class="reperes">
+<div class="repere"><h2>Comment se lit un chapitre</h2><p>L’énigme, ce que répondent les écoles, le piège logique, le cas d’actualité, « À vous de jouer » et « Pour aller plus loin ».</p></div>
+<div class="repere"><h2>Six fils rouges</h2><p class="fils"><span>IA</span><span>Climat</span><span>Dette</span><span>Démocratie</span><span>Géoéconomie</span><span>Inégalités</span></p></div>
+<div class="repere"><h2>L’IA comme partenaire</h2><p>Le contradicteur, le salon des économistes, l’IA prise en défaut, le labo de données : chaque exercice exige une vérification.</p></div>
+</section>
+
+<section id="sommaire" class="sommaire">
+<h2>Sommaire</h2>
+<p class="legende"><span class="pastille en-ligne"></span> en ligne <span class="pastille relecture"></span> en relecture</p>
+<div class="partie">
+<p class="partie-num">Partie I</p><h3>Les questions fondatrices</h3><ol>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">1</span> <a href="chapitres/richesse/">D’où vient la richesse ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">2</span> <a href="chapitres/marche/">Le marché est-il naturel ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">3</span> <a href="chapitres/valeur-ajoutee/">Comment se partage la valeur ajoutée ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">4</span> <a href="chapitres/prix/">Peut-on mettre un prix sur tout ?</a></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">5</span> Sommes-nous rationnels ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">6</span> <a href="chapitres/absurdites-collectives/">Pourquoi des individus rationnels produisent-ils ensemble des absurdités ?</a></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie II</p><h3>Les grandes questions modernes</h3><ol>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">7</span> <a href="chapitres/chiffres/">Que valent les chiffres de l’économie ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">8</span> <a href="chapitres/chomage/">Pourquoi du chômage alors qu’il y a du travail à faire ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">9</span> <a href="chapitres/monnaie/">Qu’est-ce que la monnaie ?</a></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">10</span> L’État peut-il créer de l’argent sans limite ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">11</span> <a href="chapitres/inflation/">Pourquoi les prix s’envolent-ils ?</a></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">12</span> Pourquoi les crises reviennent-elles toujours ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">13</span> La dette publique est-elle une bombe ou un épouvantail ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">14</span> <a href="chapitres/inegalites/">Les inégalités sont-elles le prix de la croissance ?</a></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">15</span> Pourquoi l’État-providence a-t-il triomphé après 1945 ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">16</span> <a href="chapitres/contre-l-etat/">Pourquoi s’est-on retourné contre l’État après 1980 ?</a></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">17</span> Jusqu’où peut aller le rejet de l’État ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie III</p><h3>Innover</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">18</span> D’où viennent les innovations ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">19</span> Comment les entreprises changent-elles ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">20</span> Pourquoi la technique suit-elle des rails ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">21</span> Pourquoi l’économie avance-t-elle par grandes vagues ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">22</span> <a href="chapitres/silicon-valley/">Pourquoi pas de Silicon Valley en Europe ?</a></li>
+<li class="en-ligne"><span class="pastille en-ligne" aria-hidden="true"></span><span class="num">23</span> <a href="chapitres/ia/">Que va faire l’IA ?</a></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie IV</p><h3>Se développer</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">24</span> Pourquoi certains pays sont-ils riches et d’autres pauvres ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">25</span> Pourquoi certains territoires décrochent-ils ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">26</span> L’aide au développement sert-elle à quelque chose ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">27</span> La Chine a-t-elle inventé une autre voie ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie V</p><h3>L'Europe</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">28</span> Que peut une union d’États qui n’est pas un État ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">29</span> L’euro était-il une erreur ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">30</span> Le commerce rend-il la paix plus probable ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">31</span> L’Europe peut-elle tenir entre Washington et Pékin ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie VI</p><h3>L'action publique</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">32</span> Pourquoi l’État fait-il ce que le marché ne fait pas ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">33</span> Y a-t-il trop d’État ? Deux siècles de critique <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">34</span> L’État dépense-t-il trop, ou mal ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">35</span> Qui paiera nos retraites ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">36</span> Taxer les riches les fait-il fuir ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">37</span> Pourquoi la taxe carbone met-elle les gens dans la rue ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">38</span> Où sont passés les États stratèges ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">39</span> Comment savoir si une politique a marché ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Partie VII</p><h3>Les règles du jeu</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">40</span> Pourquoi les règles comptent-elles plus que les joueurs ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">41</span> Le capitalisme a-t-il plusieurs visages ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">42</span> Qui possède l’IA possède-t-il l’économie ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">43</span> Le marché et la démocratie peuvent-ils vivre ensemble ? <span class="visually-hidden">(en relecture)</span></li>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">44</span> Le capitalisme peut-il respecter les limites planétaires ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="partie">
+<p class="partie-num">Épilogue</p><h3>Pour finir</h3><ol>
+<li class="relecture"><span class="pastille relecture" aria-hidden="true"></span><span class="num">45</span> Faut-il une seule science économique ? <span class="visually-hidden">(en relecture)</span></li>
+</ol></div>
+<div class="annexes"><h3>Annexes</h3><div class="cartes">
+<div class="carte relecture"><p class="partie-num">Annexe A · en relecture</p><p class="carte-titre">La boîte à outils</p><p>Savoir lire un taux, un indice, un ratio de dette.</p></div>
+<div class="carte relecture"><p class="partie-num">Annexe B · en relecture</p><p class="carte-titre">Le lexique de la logique</p><p>Les sophismes rencontrés au fil des chapitres, classés par familles.</p></div>
+<a class="carte" href="annexes/bestiaire/"><p class="partie-num">Annexe C · en ligne</p><p class="carte-titre">Le bestiaire des économistes</p><p>Les personnages du livre, rangés par familles.</p></a>
+</div></div></section>
+
+<section class="apropos">
+<h2>À propos</h2>
+<p>Texte sous licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">Creative Commons BY-NC-SA 4.0</a> : vous pouvez le partager et l’adapter, sans usage commercial, en citant l’auteur et sous la même licence. Le livre est écrit avec l’aide de l’IA ; chaque chiffre et chaque référence sont vérifiés avant publication, et seuls les chapitres relus sont en ligne. Les versions PDF et EPUB se téléchargent depuis le menu.</p>
+</section>
+</div>
+```
+
+:::
+
+::: {.content-visible unless-format="html"}
+
+Ce manuel d'économie politique en accès ouvert part, à chaque chapitre, d'une énigme, confronte les réponses des écoles sans trancher à la place du lecteur, démonte un piège logique et relit l'actualité avec ces outils.
+
+Texte sous licence Creative Commons BY-NC-SA 4.0. Seuls les chapitres relus figurent dans cette version ; les autres sont en relecture.
+
+:::

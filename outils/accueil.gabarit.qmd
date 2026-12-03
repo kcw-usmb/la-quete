@@ -1,0 +1,42 @@
+---
+title: "La Quête — le livre"
+subtitle: "L'économie en quarante-quatre questions"
+toc: false
+page-layout: full
+title-block-banner: false
+---
+
+::: {.content-visible when-format="html"}
+
+```{=html}
+<div class="accueil">
+<section class="hero">
+<p class="kicker">Manuel d’économie politique · accès ouvert</p>
+<p class="chapo">Chaque chapitre part d’une énigme, confronte les réponses des écoles sans trancher à votre place, démonte un piège logique et relit l’actualité avec ces outils. Pour les étudiants de licence, et pour quiconque veut se faire son propre jugement.</p>
+<p class="actions"><a class="bouton plein" href="chapitres/monnaie/">Commencer par la monnaie (ch. 9)</a> <a class="bouton" href="#sommaire">Voir le sommaire</a></p>
+</section>
+
+<section class="reperes">
+<div class="repere"><h2>Comment se lit un chapitre</h2><p>L’énigme, ce que répondent les écoles, le piège logique, le cas d’actualité, « À vous de jouer » et « Pour aller plus loin ».</p></div>
+<div class="repere"><h2>Six fils rouges</h2><p class="fils"><span>IA</span><span>Climat</span><span>Dette</span><span>Démocratie</span><span>Géoéconomie</span><span>Inégalités</span></p></div>
+<div class="repere"><h2>L’IA comme partenaire</h2><p>Le contradicteur, le salon des économistes, l’IA prise en défaut, le labo de données : chaque exercice exige une vérification.</p></div>
+</section>
+
+<!-- SOMMAIRE -->
+
+<section class="apropos">
+<h2>À propos</h2>
+<p>Texte sous licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr">Creative Commons BY-NC-SA 4.0</a> : vous pouvez le partager et l’adapter, sans usage commercial, en citant l’auteur et sous la même licence. Le livre est écrit avec l’aide de l’IA ; chaque chiffre et chaque référence sont vérifiés avant publication, et seuls les chapitres relus sont en ligne. Les versions PDF et EPUB se téléchargent depuis le menu.</p>
+</section>
+</div>
+```
+
+:::
+
+::: {.content-visible unless-format="html"}
+
+Ce manuel d'économie politique en accès ouvert part, à chaque chapitre, d'une énigme, confronte les réponses des écoles sans trancher à la place du lecteur, démonte un piège logique et relit l'actualité avec ces outils.
+
+Texte sous licence Creative Commons BY-NC-SA 4.0. Seuls les chapitres relus figurent dans cette version ; les autres sont en relecture.
+
+:::

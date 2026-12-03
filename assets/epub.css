@@ -1,0 +1,4 @@
+body { font-family: serif; line-height: 1.5; }
+.fil-rouge { font-family: sans-serif; font-size: 0.75em; text-transform: uppercase; color: #1F5C4A; }
+.piege { border: 2px solid #1C1B19; padding: 0.5em 1em; margin: 1.5em 0; }
+.portrait { border-left: 3px solid #1F5C4A; padding-left: 1em; margin: 1.5em 0; }

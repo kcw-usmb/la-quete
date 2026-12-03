@@ -1,0 +1,17 @@
+<script>
+// Ajoute en bas de chaque page un bouton « Signaler une erreur » qui prépare un courriel
+// avec le titre et l'adresse de la page.
+document.addEventListener("DOMContentLoaded", function () {
+  var main = document.querySelector("main.content");
+  if (!main) return;
+  var titre = document.title;
+  var lien = "mailto:kcoll@univ-smb.fr"
+    + "?subject=" + encodeURIComponent("La Quête — erreur : " + titre)
+    + "&body=" + encodeURIComponent("Page : " + window.location.href + "\n\nPassage concerné :\n\nCe qui me semble faux, et la source :\n");
+  var bloc = document.createElement("div");
+  bloc.className = "signaler-bloc";
+  bloc.innerHTML = 'Une erreur, une source douteuse ? <a href="' + lien + '">Signaler une erreur</a>';
+  main.appendChild(bloc);
+  document.querySelectorAll("a.signaler").forEach(function (a) { a.setAttribute("href", lien); });
+});
+</script>

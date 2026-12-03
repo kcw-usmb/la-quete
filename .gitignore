@@ -1,0 +1,7 @@
+/.quarto/
+/_book/
+*.log
+*.tex
+/index_files/
+
+**/*.quarto_ipynb
